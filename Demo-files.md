@@ -8,9 +8,9 @@ GOTV demos contain network packets that represent changes anywhere in the game w
 
 In most Source engine games demo files are encoded in a proprietary binary format. (In Dota 2, demo files are encoded in Protobuf - see [Dota 2 Demo Format](https://developer.valvesoftware.com/wiki/Dota_2_Demo_Format).) As demo files mainly consist of network packets, they are very space efficient. The messages have been carefully crafted by the game developers to pack the data as tightly as possible. The format is largely undocumented, the most complete official source being Valve's own [demoinfogo tool](https://github.com/ValveSoftware/csgo-demoinfo). Broadly speaking, a network packet can consist of:
 
-- Game events. These are events that are broadcast to all players, mainly for displaying information on the HUD. Examples include when a player dies or when the bomb is planted.
+- [Game events](https://github.com/saul/demofile/wiki/Game-events). These are events that are broadcast to all players, mainly for displaying information on the HUD. Examples include when a player dies or when the bomb is planted.
 - User messages. These serve a similar purpose to game events, but instead of being broadcast can be sent to just a subset of players. For example, chat messages can be sent to all players, or only to some players for team chat.
-- Entity changes. For example, when a player moves or buys a weapon.
+- [Entity changes](https://github.com/saul/demofile/wiki/Entity-changes). For example, when a player moves or buys a weapon.
 - Sounds. For example, player footsteps or grenade explosions.
-- User commands (POV demos only). Contains information about the player's inputs: which keys are pressed and any movement of the mouse.
+- [User commands](https://github.com/saul/demofile/wiki/User-commands) (POV demos only). Contains information about the player's inputs: which keys are pressed and any movement of the mouse.
 - Other engine messages, for example _string table_ changes.
