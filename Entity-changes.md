@@ -16,7 +16,7 @@ Imagine you want to track each time a weapon has its silencer attached or remove
 demoFile.entities.on("change", e => {
   for (const change of e.changes) {
     if (
-      change.tableName === "DT_WeaponCSBase" ||
+      change.tableName === "DT_WeaponCSBase" &&
       change.varName === "m_bSilencerOn"
     ) {
       var attached = change.newValue ? "attached" : "removed";
